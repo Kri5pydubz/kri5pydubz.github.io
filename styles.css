@@ -50,78 +50,7 @@
 }
 .hero-tag{position:absolute;left:0.9rem;bottom:1.1rem;z-index:2;font-family:"Permanent Marker",cursive;font-size:clamp(1.5rem,5vw,2.1rem);line-height:1;color:var(--tag);text-shadow:2px 2px 0 var(--ink),4px 4px 0 var(--spray),-1px -1px 0 var(--ink),1px -1px 0 var(--ink),-1px 1px 0 var(--ink);transform:rotate(-4deg);pointer-events:none;white-space:nowrap;}
 @media (prefers-reduced-motion:reduce){.hero-tag{transform:none;}}
-/* League table */
-.league{margin-bottom:1.5rem;}
-.league-scroll{margin:1.4rem 0 0;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;border:var(--outline) solid var(--bone);background:var(--ink);box-shadow:6px 6px 0 var(--spray);}
-.league-scroll:focus-visible{outline:3px solid var(--atomic);outline-offset:3px;}
-.league-table{width:100%;min-width:44rem;border-collapse:collapse;font-variant-numeric:tabular-nums;}
-.league-table caption{caption-side:top;text-align:left;padding:0.6rem 0.85rem 0.5rem;font-family:"Permanent Marker",cursive;font-size:1.1rem;color:var(--tag);border-bottom:2px dashed rgba(244,241,234,0.25);}
-.league-table th,.league-table td{padding:0.6rem 0.65rem;text-align:center;white-space:nowrap;border-bottom:1px solid rgba(244,241,234,0.12);}
-.league-table thead th{font-family:"Black Ops One",system-ui,sans-serif;font-weight:400;font-size:0.9rem;letter-spacing:0.04em;color:var(--ink);background:var(--atomic);border-bottom:var(--outline) solid var(--ink);}
-.league-table thead th{white-space:normal;line-height:1.15;vertical-align:bottom;min-width:4.6rem;}
-.league-table thead .lt-pos{min-width:0;}
-.league-table thead .lt-player{min-width:9rem;}
-.league-table .lt-player{text-align:left;}
-.league-table tbody .lt-player{font-family:"Black Ops One",system-ui,sans-serif;font-weight:400;font-size:1.02rem;color:var(--bone);}
-.league-table tbody tr:nth-child(even){background:rgba(244,241,234,0.04);}
-.league-table tbody tr:hover{background:rgba(184,240,0,0.08);}
-.league-table .lt-pos{width:3.2rem;color:var(--tag);font-weight:700;}
-.league-table thead .lt-pos{color:var(--ink);}
-.league-table tbody .lt-pts{font-family:"Black Ops One",system-ui,sans-serif;font-size:1.1rem;color:var(--atomic);}
-.league-table thead .lt-pts{background:var(--tag);}
-.league-table tbody tr:last-child th,.league-table tbody tr:last-child td{border-bottom:0;}
-.league-swipe{display:none;margin:0.7rem 0 0 !important;font-family:"Permanent Marker",cursive;font-size:0.95rem;color:var(--tag);}
-@media (max-width:47.99rem){.league-swipe{display:block;}}
-.league-updated{margin:1rem 0 0 !important;font-size:0.9rem;opacity:0.85;}
-.league-how{margin:1.4rem 0 0;padding:0.9rem 1rem;max-width:40rem;border:2px dashed var(--tag);transform:rotate(-0.4deg);}
-.league-how h3{margin:0 0 0.4rem;font-family:"Permanent Marker",cursive;font-weight:400;font-size:1.25rem;color:var(--tag);}
-.league-how p + p{margin-top:0.5rem;}
-.league-key{font-size:0.85rem;opacity:0.85;}
-@media (max-width:30rem){.league-table{min-width:40rem;}.league-table th,.league-table td{padding:0.5rem 0.45rem;}.league-table tbody .lt-player{font-size:0.92rem;}}
-@media (prefers-reduced-motion:reduce){.league-how{transform:none;}}
-.league-results{margin:1.8rem 0 0;max-width:40rem;}
-.league-results h3,.spot-card h3{margin:0 0 0.6rem;font-family:"Black Ops One",system-ui,sans-serif;font-weight:400;font-size:1.35rem;color:var(--bone);}
-.results-feed{list-style:none;margin:0;padding:0;display:grid;gap:0.5rem;}
-.results-feed li{padding:0.6rem 0.85rem;background:var(--ink);border:2px solid var(--bone);box-shadow:3px 3px 0 var(--atomic);}
-.results-feed li:nth-child(even){box-shadow:3px 3px 0 var(--spray);}
-.results-empty{font-style:italic;opacity:0.9;border-style:dashed !important;box-shadow:none !important;}
-.result{display:flex;flex-wrap:wrap;align-items:baseline;gap:0.3rem 0.8rem;}
-.result-date{font-weight:700;font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--tag);min-width:3.6rem;}
-.result-line{font-weight:600;}
-.result-win{color:var(--atomic);font-weight:700;}
-.result-score{font-family:"Black Ops One",system-ui,sans-serif;padding:0 0.3rem;color:var(--bone);}
-.result-note{font-size:0.85rem;opacity:0.8;}
-.spotlight{display:grid;gap:1rem;margin:1.8rem 0 0;max-width:40rem;}
-.spot-card{padding:0.9rem 1rem 1rem;background:var(--ink);border:var(--outline) solid var(--tag);box-shadow:5px 5px 0 var(--spray);transform:rotate(-0.6deg);}
-.spot-card--alt{border-color:var(--atomic);box-shadow:5px 5px 0 var(--tag);transform:rotate(0.6deg);}
-.spot-card h3{font-family:"Permanent Marker",cursive;color:var(--tag);font-size:1.2rem;margin-bottom:0.3rem;}
-.spot-card--alt h3{color:var(--atomic);}
-.spot-card p{margin:0;}
-.spot-name{display:block;font-family:"Black Ops One",system-ui,sans-serif;font-size:1.5rem;color:var(--bone);}
-.spot-meta{display:block;font-size:0.9rem;opacity:0.85;}
-.spot-tbd{font-weight:700;opacity:0.9;}
-@media (min-width:40rem){.spotlight{grid-template-columns:1fr 1fr;}}
-@media (prefers-reduced-motion:reduce){.spot-card{transform:none;}}
-.league-info{display:grid;gap:1.2rem;margin:1.4rem 0 0;align-items:start;}
-.league-info .league-how{margin:0;max-width:none;}
-.league-rules{border-color:var(--atomic);transform:rotate(0.4deg);}
-.league-rules h3{color:var(--atomic);}
-.league-rules ol{margin:0;padding-left:1.3rem;display:grid;gap:0.45rem;}
-@media (min-width:48rem){.league-info{grid-template-columns:1fr 1fr;max-width:56rem;}}
-@media (prefers-reduced-motion:reduce){.league-rules{transform:none;}}
 nav{flex-wrap:wrap;}
-.history-filter{display:flex;flex-wrap:wrap;align-items:center;gap:0.5rem 0.75rem;margin:1rem 0 0;}
-.history-filter[hidden]{display:none;}
-.history-filter label{font-weight:700;}
-.history-filter select{font:inherit;font-weight:600;color:var(--bone);background:var(--ink);border:2px solid var(--bone);padding:0.35rem 0.6rem;box-shadow:3px 3px 0 var(--spray);max-width:100%;}
-.history-count{margin:0.6rem 0 0 !important;font-size:0.9rem;opacity:0.85;}
-.history-count:empty{display:none;}
-.history-list{margin:1.2rem 0 0;max-width:40rem;display:grid;gap:1.4rem;}
-.history-day h3{margin:0 0 0.6rem;font-family:"Permanent Marker",cursive;font-weight:400;font-size:1.2rem;color:var(--tag);}
-.history-outcome{font-family:"Permanent Marker",cursive;font-size:0.95rem;color:var(--atomic);}
-.history-empty{padding:0.75rem 0.95rem;background:var(--ink);border:2px dashed var(--bone);font-style:italic;max-width:40rem;}
-.history-empty a{font-style:normal;font-weight:700;}
-.results-more{margin:0.75rem 0 0 !important;font-weight:700;}
 
 /* legal small print */
 .legal-links{font-size:.85rem;margin-top:.6rem;opacity:.85}
@@ -162,3 +91,11 @@ nav{flex-wrap:wrap;}
 .when-dubzilla{display:block;width:clamp(84px,18vw,120px);height:auto;aspect-ratio:1;object-fit:cover;margin:0 auto 0.6rem;border:var(--outline,3px) solid var(--bone);box-shadow:4px 4px 0 var(--spray);transform:rotate(-3deg);animation:dz-bob 3.2s ease-in-out infinite;}
 @keyframes dz-bob{0%,100%{transform:rotate(-3deg) translateY(0);}50%{transform:rotate(-1deg) translateY(-4px);}}
 @media (prefers-reduced-motion:reduce){.when-dubzilla{animation:none;}}
+
+/* Dubzilla Anime: homepage episode player */
+.anime{max-width:var(--max);margin:0 auto;padding:2.25rem 1.15rem;}
+.anime h2{margin:0 0 1rem;font-family:"Black Ops One",system-ui,sans-serif;font-weight:400;font-size:clamp(1.7rem,5vw,2.7rem);line-height:1.05;color:var(--atomic);text-shadow:2px 2px 0 var(--ink);}
+.anime-frame{max-width:60rem;border:var(--outline) solid var(--bone);box-shadow:6px 6px 0 var(--ink),12px 12px 0 var(--spray);background:#000;}
+.anime-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;}
+.anime-caption{margin:1.1rem 0 0.9rem;}
+.anime-actions{display:flex;gap:12px;flex-wrap:wrap;}

@@ -1,46 +1,54 @@
 {
   "_readme": "Feed for news.html 'Tekken posts'. Daily updates edit ONLY this file. 'posts' is newest first; each item: id (X post id), name (display name), handle (no @), date (ISO 8601 UTC), text (plain post text, no HTML), url (https://x.com/<handle>/status/<id>). Keep 3-6 items. Bump 'updated'.",
-  "updated": "2026-11-17",
+  "updated": "2026-12-22",
   "posts": [
     {
-      "id": "2122473775488753776",
+      "id": "2133875141096399144",
       "name": "TEKKEN",
       "handle": "TEKKEN",
-      "date": "2026-11-16T23:35:56Z",
-      "text": "Roger Jr.'s General Access starts today!\n\nFind out the story behind his inclusion in the game with our \"GREAT TEKKEN ANIMALS\" short comic🔥\n\n#TEKKEN8",
-      "url": "https://x.com/TEKKEN/status/2122473775488753776"
+      "date": "2026-12-18T10:40:53Z",
+      "text": "Stuck on Christmas gifts? Check out our latest #TEKKEN merch🎁",
+      "url": "https://x.com/TEKKEN/status/2133875141096399144"
     },
     {
-      "id": "2121258082722574466",
+      "id": "2133424079554150601",
       "name": "TEKKEN",
       "handle": "TEKKEN",
-      "date": "2026-11-13T15:05:12Z",
-      "text": "We’ve confirmed the following issue in #TEKKEN8 Ver.3.03.01 (all platforms):\n\n- New avatar creation only: “Paul Look-Alike Set” items can be equipped even if not purchased/owned\n\n- Finishing editing with unowned items equipped may block Main Menu access on next login",
-      "url": "https://x.com/TEKKEN/status/2121258082722574466"
+      "date": "2026-12-17T04:48:32Z",
+      "text": "Enjoy special prices on eligible items during the #TEKKEN shop sale🙌\n\n🔻General Costumes\nVigilante Tech Pack\nCyber Phantom Pack\n\n🔻Classic Costumes\nKazuya\nDevil Jin\n\n🔻Avatar Skins\nBunny-Ears Dancer Set\nDragnov\nArmor King\nMiary Zo",
+      "url": "https://x.com/TEKKEN/status/2133424079554150601"
     },
     {
-      "id": "2120735704267501817",
+      "id": "2133423334373065199",
       "name": "TEKKEN",
       "handle": "TEKKEN",
-      "date": "2026-11-12T04:29:27Z",
-      "text": "Participate in the #TWT2026 Global Finals!\n\nFight for the last spot to compete in TEKKEN World Tour Finals!\n\n▶️ Entry Deadline:\nUntil 4:00 AM on Dec 18 PST | 1:00 PM on Dec 18 CET\n\nThe top 3 finishers in the #TWT2026 Global Finals will be awarded special titles 🎖️",
-      "url": "https://x.com/TEKKEN/status/2120735704267501817"
+      "date": "2026-12-17T04:45:34Z",
+      "text": "Selected items from “TEKKEN FIGHT PASS - ROUND 2” are back on sale for a limited time!\n\nFree and Premium items from “ROUND 2” are making a comeback in their own respective packs.\n\n📅Sales Period [PST]\nDecember 17, 2026 – January 14, 2027, until 0:00",
+      "url": "https://x.com/TEKKEN/status/2133423334373065199"
     },
     {
-      "id": "2120735531646501271",
+      "id": "2133422897255354371",
       "name": "TEKKEN",
       "handle": "TEKKEN",
-      "date": "2026-11-12T04:28:46Z",
-      "text": "Show your support for #TWT2026 Global Finals!\n\nEveryone who logs into TEKKEN 8 during the specified period can receive the following item:\n▶️“TWT 2026 Community Plate”\n\nPlus, the top 3 players from #TWT2024 and #TWT2025 will receive a special title plate featuring their names 🎖️",
-      "url": "https://x.com/TEKKEN/status/2120735531646501271"
+      "date": "2026-12-17T04:43:50Z",
+      "text": "January 26 2027 will mark #TEKKEN8's third launch anniversary! To celebrate, all players who log in will receive commemorative items as a gift 🎁\n\n🔽Contents\n・3rd Anniversary Title & Title Plate\n・Holo Art “HAPPY BIRTHDAY”\n\n🔽Period\nJanuary 26, 0:00 PST – April 1, 23:59 PM PST",
+      "url": "https://x.com/TEKKEN/status/2133422897255354371"
     },
     {
-      "id": "2120735029865189702",
+      "id": "2133421550153965685",
       "name": "TEKKEN",
       "handle": "TEKKEN",
-      "date": "2026-11-12T04:26:47Z",
-      "text": "Selected items from the “TEKKEN FIGHT PASS - ROUND 2” will be restocked for a limited time⏳\n\n📅 Sales Period\nDecember 17, 2026 – January 14, 2027",
-      "url": "https://x.com/TEKKEN/status/2120735029865189702"
+      "date": "2026-12-17T04:38:29Z",
+      "text": "Maintenance is complete and Patch v3.03.06 is now live!\n\nRead the full patch notes here 🤜",
+      "url": "https://x.com/TEKKEN/status/2133421550153965685"
+    },
+    {
+      "id": "2133142816943690134",
+      "name": "TEKKEN",
+      "handle": "TEKKEN",
+      "date": "2026-12-16T10:10:54Z",
+      "text": "The limited-time event #TEKKEN Ball Fest is here🔥\n\nEarn points based on your wins and losses, and aim for the top of the leaderboard!\n\nTo participate, enter the Event Lounge and take a seat at an available arcade cabinet🤜🤛\n\n📅 Dec. 17, 00:00 PST – Jan. 14, 00:00 PST",
+      "url": "https://x.com/TEKKEN/status/2133142816943690134"
     }
   ]
 }
