@@ -21,10 +21,10 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#111111">
+  <meta name="theme-color" content="#05060f">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Barlow:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=20261024c">
   <link rel="stylesheet" href="assets/seasonal-vicecity.css?v=20261111c">
   <script type="application/ld+json">
@@ -44,6 +44,7 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="assets/anime-theme.css?v=20261222a">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -71,26 +72,42 @@
   <main id="main">
     <section class="hero" id="top">
       <div class="hero-copy">
-        <p class="kicker">UK Tekken scene · DUBZ crew</p>
+        <p class="kicker">DUBZILLA ANIME · DUBZ CREW · UK TEKKEN</p>
         <h1 class="wordmark">Kri<span class="five">5</span>pydubz</h1>
         <p class="hook">Kri5pydubz. Let’s run it.</p>
         <p class="lede">Alley tags, anime frames, good vibes nights. Not a coaching clinic. Not a ranked sweat factory. Just the crew and the session.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://www.tiktok.com/@kri5pydubz">Catch it on TikTok</a>
-          <a class="btn btn-ghost" href="members">DUBZ Members</a>
+          <a class="btn btn-primary" href="#anime">Watch Episode 01</a>
+          <a class="btn btn-ghost" href="https://www.tiktok.com/@kri5pydubz">Catch it on TikTok</a>
           <p class="when-chip"><a href="#when">Check here for the next stream</a></p>
         </div>
+        <p class="hero-next"><span class="dot" aria-hidden="true"></span><span>Episode 02: <strong>Dead Air</strong> · Coming Next</span></p>
       </div>
-      <figure class="hero-art">
-        <img
-          src="assets/kri5pydubz-dubzilla-wide.jpg"
-          srcset="assets/kri5pydubz-dubzilla-wide-800.jpg 800w, assets/kri5pydubz-dubzilla-wide.jpg 1600w"
-          sizes="(min-width: 72rem) 68rem, (min-width: 70rem) calc(100vw - 4rem), calc(100vw - 2.3rem)"
-          width="1600" height="900"
-          loading="eager" decoding="async"
-          alt="Kri5pydubz and Dubzilla chilling by a DUBZ graffiti wall">
-        <span class="hero-tag" aria-hidden="true">Kri5pydubz</span>
+      <figure class="hero-art hero-panel">
+        <span class="hero-ep">EP.01 // NOW SHOWING</span>
+        <a href="#anime" aria-label="Watch DUBZILLA Episode 01: The Forbidden Sample">
+          <img
+            src="assets/videos/dubzilla-anime-ep01-poster.jpg"
+            width="1280" height="720"
+            loading="eager" decoding="async"
+            alt="DUBZILLA Episode 01: The Forbidden Sample title card, a figure in an orange hoodie looking out over a neon city at night">
+        </a>
+        <span class="hero-tag" aria-hidden="true">EP.01 // THE FORBIDDEN SAMPLE</span>
       </figure>
+    </section>
+
+    <section class="hub" id="explore" aria-labelledby="hub-title">
+      <div class="hub-head">
+        <p class="section-tag">Enter the DUBZ world</p>
+      </div>
+      <h2 id="hub-title">Pick your panel</h2>
+      <ul class="hub-grid">
+        <li><a class="hub-card hub-card--anime" href="#anime"><span class="hub-no">01 // ANIME</span><span class="hub-name">Dubzilla Anime</span><span class="hub-meta">Episode 01: The Forbidden Sample</span><span class="hub-go">Watch now →</span></a></li>
+        <li><a class="hub-card hub-card--games" href="play"><span class="hub-no">02 // GAMES</span><span class="hub-name">DUBZ Lab</span><span class="hub-meta">Neon Streets · Dubz Highway Racer</span><span class="hub-go">Play →</span></a></li>
+        <li><a class="hub-card hub-card--news" href="news"><span class="hub-no">03 // NEWS</span><span class="hub-name">DUBZ News</span><span class="hub-meta">Crew updates and Tekken 8 news</span><span class="hub-go">Read →</span></a></li>
+        <li><a class="hub-card hub-card--crew" href="members"><span class="hub-no">04 // CREW</span><span class="hub-name">DUBZ Members</span><span class="hub-meta">The crew wall</span><span class="hub-go">Meet the crew →</span></a></li>
+        <li><a class="hub-card hub-card--socials" href="#watch"><span class="hub-no">05 // SOCIALS</span><span class="hub-name">Find DUBZ</span><span class="hub-meta">TikTok · YouTube · Twitch · IG · X</span><span class="hub-go">Pull up →</span></a></li>
+      </ul>
     </section>
 
 
@@ -114,18 +131,35 @@
     </section>
 
     <section class="anime" id="anime" aria-labelledby="anime-title">
-      <p class="section-tag">Dubzilla Anime</p>
-      <h2 id="anime-title">Episode 01: The Forbidden Sample 🦖</h2>
-      <div class="anime-frame">
-        <video controls playsinline preload="metadata" poster="assets/videos/dubzilla-anime-ep01-poster.jpg" width="1280" height="720" aria-label="DUBZILLA Episode 01: The Forbidden Sample">
-          <source src="assets/videos/dubzilla-anime-ep01-the-forbidden-sample.mp4" type="video/mp4">
-          Your browser can’t play this video. <a href="assets/videos/dubzilla-anime-ep01-the-forbidden-sample.mp4">Download Episode 01</a>.
-        </video>
-      </div>
-      <p class="anime-caption"><strong>DUBZILLA Episode 01: The Forbidden Sample.</strong> Press play and watch it right here.</p>
-      <div class="anime-actions">
-        <a class="btn btn-primary" href="news#dubz">DUBZ news</a>
-        <a class="btn btn-ghost" href="https://www.youtube.com/@Kri5pydubz" target="_blank" rel="noopener">YouTube @Kri5pydubz</a>
+      <div class="anime-inner">
+        <div class="anime-head">
+          <div>
+            <p class="section-tag">Dubzilla Anime</p>
+            <h2 id="anime-title">Episode 01: The Forbidden Sample 🦖</h2>
+          </div>
+          <span class="ep-badge">Episode 02: Dead Air — Coming Next</span>
+        </div>
+        <div class="anime-layout">
+          <div class="anime-frame">
+            <video controls playsinline preload="metadata" poster="assets/videos/dubzilla-anime-ep01-poster.jpg" width="1280" height="720" aria-label="DUBZILLA Episode 01: The Forbidden Sample">
+              <source src="assets/videos/dubzilla-anime-ep01-the-forbidden-sample.mp4" type="video/mp4">
+              Your browser can’t play this video. <a href="assets/videos/dubzilla-anime-ep01-the-forbidden-sample.mp4">Download Episode 01</a>.
+            </video>
+          </div>
+          <div class="anime-side">
+            <p class="anime-caption"><strong>DUBZILLA Episode 01: The Forbidden Sample.</strong> Press play and watch it right here.</p>
+            <div class="anime-actions">
+              <a class="btn btn-primary" href="https://youtu.be/Derx8u6zK4I" target="_blank" rel="noopener">Watch on YouTube</a>
+              <a class="btn btn-ghost" href="news#dubz">DUBZ news</a>
+            </div>
+            <div class="ep-next-card">
+              <p class="ep-next-label">Up next // EP.02</p>
+              <h3>Dead Air</h3>
+              <p>Episode 02 of the Dubzilla anime is coming next.</p>
+              <span class="ep-wave" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
