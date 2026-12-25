@@ -1,6 +1,6 @@
 /* ==========================================================================
    DUBZILLA ANIME THEME — dark gothic-neon skin for kri5pydubz.com
-   Loaded last on every site page, after styles.css and the seasonal sheet,
+   Loaded last on every site page, after styles.css,
    so it only overrides looks. Remove the anime-theme.css <link> tags to
    return to the previous look. Palette pulled from Dubzilla Anime Ep.01/02:
    midnight blue, violet rift glow, electric cyan, gold title lettering,
@@ -32,7 +32,7 @@
 
   --display: "Anton", "Bebas Neue", "Arial Narrow", Impact, sans-serif;
   --hud: "Share Tech Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --body: "Barlow", "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --body: "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
   --cut: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
   --cut-sm: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
@@ -145,9 +145,6 @@ nav a[aria-current="page"] { color: var(--gold); border-bottom-color: var(--gold
   color: #fff;
   text-shadow: 0 0 28px rgba(54, 230, 255, 0.35), 4px 4px 0 rgba(168, 85, 255, 0.55);
 }
-body:has(#gta6-drop) .hero .wordmark {
-  text-shadow: 0 0 28px rgba(54, 230, 255, 0.35), 4px 4px 0 rgba(168, 85, 255, 0.55);
-}
 #top .wordmark {
   background: linear-gradient(180deg, #ffffff 0%, #dfe8ff 55%, #9fb4ff 100%);
   -webkit-background-clip: text;
@@ -197,7 +194,6 @@ h2, h3 { letter-spacing: 0.01em; }
   letter-spacing: 0.02em;
 }
 .who h2, .watch h2, .news h2 { color: #fff; text-shadow: 3px 3px 0 rgba(168, 85, 255, 0.55); }
-body:has(#gta6-drop) .who h2 { text-shadow: 3px 3px 0 rgba(168, 85, 255, 0.55); }
 
 .section-tag {
   font-family: var(--hud);
@@ -318,8 +314,7 @@ body:has(#gta6-drop) .who h2 { text-shadow: 3px 3px 0 rgba(168, 85, 255, 0.55); 
 #top .hero-art {
   padding: 0;
 }
-#top .hero-art img,
-body:has(#gta6-drop) #top .hero-art img {
+#top .hero-art img {
   border: 1px solid rgba(54, 230, 255, 0.55);
   transform: none;
   clip-path: var(--cut);
@@ -684,39 +679,6 @@ body:has(#gta6-drop) #top .hero-art img {
 .door-name { font-family: var(--display); font-weight: 400; letter-spacing: 0.05em; text-transform: uppercase; font-size: 1.3rem; }
 .door-meta { font-family: var(--hud); font-size: 0.82rem; letter-spacing: 0.06em; color: var(--muted); }
 
-/* ---------- GTA 6 countdown: retint to the midnight anime palette ---------- */
-.gta6-drop {
-  border-block: 1px solid rgba(168, 85, 255, 0.35);
-  background:
-    radial-gradient(40rem 20rem at 50% 0%, rgba(168, 85, 255, 0.25), transparent 70%),
-    linear-gradient(180deg, #0a0b22 0%, #14103a 55%, #0a1530 100%);
-}
-.gta6-drop::before {
-  background: repeating-linear-gradient(to bottom, rgba(255, 201, 60, 0.55) 0 11px, rgba(255, 220, 130, 0.55) 11px 13px, transparent 13px 19px);
-  box-shadow: 0 0 48px rgba(168, 85, 255, 0.45);
-  opacity: 0.35;
-}
-.gta6-drop::after {
-  background:
-    repeating-linear-gradient(90deg, transparent 0 36px, rgba(168, 85, 255, 0.4) 36px 38px),
-    repeating-linear-gradient(0deg, transparent 0 20px, rgba(54, 230, 255, 0.3) 20px 22px);
-}
-.gta6-dubzilla img {
-  border: 1px solid rgba(54, 230, 255, 0.7);
-  box-shadow: 0 0 0 1px rgba(168, 85, 255, 0.6), 8px 8px 0 rgba(168, 85, 255, 0.35), 0 0 24px rgba(54, 230, 255, 0.3);
-  transform: none;
-}
-.gta6-drop h2 { font-family: var(--display); font-weight: 400; text-transform: uppercase; text-shadow: 0 0 18px rgba(168, 85, 255, 0.6); }
-.gta6-drop .section-tag { background: rgba(54, 230, 255, 0.08); }
-.gta6-note { font-family: var(--hud); letter-spacing: 0.08em; text-shadow: none; }
-.gta6-clock-box { border: 1px solid rgba(54, 230, 255, 0.55); box-shadow: 0 0 14px rgba(54, 230, 255, 0.18); clip-path: var(--cut-sm); }
-.gta6-clock-box:nth-child(2) { border-color: rgba(255, 201, 60, 0.6); box-shadow: 0 0 14px rgba(255, 201, 60, 0.18); }
-.gta6-clock-box:nth-child(3) { border-color: rgba(182, 255, 59, 0.55); box-shadow: 0 0 14px rgba(182, 255, 59, 0.15); }
-.gta6-clock-box:nth-child(4) { border-color: rgba(168, 85, 255, 0.65); box-shadow: 0 0 14px rgba(168, 85, 255, 0.22); }
-.gta6-clock-value { font-family: var(--display); font-weight: 400; }
-.gta6-clock-label { font-family: var(--hud); color: var(--cyan); text-transform: uppercase; }
-.gta6-out { font-family: var(--display); font-weight: 400; text-transform: uppercase; color: var(--cyan); text-shadow: 0 0 18px rgba(54, 230, 255, 0.55); }
-
 /* ---------- News ---------- */
 .news-top .wordmark { font-size: clamp(2.6rem, 9vw, 5rem); }
 .news-hero-art img {
@@ -820,3 +782,21 @@ body.play-page { background: var(--void); }
   .btn, .hub-card, .doors a { transition: none; }
   .btn:hover, .hub-card:hover, .doors a:hover { transform: none; }
 }
+
+/* Catch the stream buttons */
+.when-actions { justify-content: center; }
+
+/* Fight of the Night click-to-play */
+.fotn-play {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  border: 0; padding: 0; cursor: pointer;
+  background: #000 center/cover no-repeat;
+  display: grid; place-items: center;
+}
+.fotn-play-icon {
+  width: 4.5rem; height: 3.1rem; display: grid; place-items: center;
+  background: var(--gold); color: #120c00; font-size: 1.5rem;
+  clip-path: var(--cut-sm);
+}
+.fotn-play:hover .fotn-play-icon, .fotn-play:focus-visible .fotn-play-icon { background: var(--cyan); }
+.fotn-play:focus-visible { outline: 3px solid var(--cyan); outline-offset: -3px; }

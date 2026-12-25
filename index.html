@@ -26,7 +26,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Barlow:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=20261024c">
-  <link rel="stylesheet" href="assets/seasonal-vicecity.css?v=20261111c">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -66,7 +65,7 @@
   </header>
 
   <aside class="seasonal-banner" aria-label="Variety streaming announcement">
-    <a href="news.html">Tekken 8 main, variety games, GTA 6 and React segments incoming</a>
+    <a href="news.html">Tekken 8 main, variety games and React segments incoming</a>
   </aside>
 
   <main id="main">
@@ -110,25 +109,6 @@
       </ul>
     </section>
 
-
-    <!-- Seasonal: GTA 6 launch countdown. Remove this section, assets/gta6-countdown.js and assets/seasonal-vicecity.css to revert. -->
-    <section class="gta6-drop" id="gta6-drop" aria-label="GTA 6 launch countdown">
-      <div class="gta6-drop-inner">
-        <figure class="gta6-dubzilla">
-          <img
-            src="assets/dubzilla-vicecity.jpg"
-            width="864" height="1152"
-            alt="Dubzilla in a pastel Hawaiian shirt and aviator sunglasses at sunset"
-            loading="lazy" decoding="async">
-        </figure>
-        <div class="gta6-drop-copy">
-          <p class="section-tag">Coming soon</p>
-          <h2 id="gta6-heading">GTA 6 drops in</h2>
-          <div id="gta6-countdown" aria-live="polite" aria-atomic="true"></div>
-          <p class="gta6-note">Release date: 19 Nov 2026, midnight UK</p>
-        </div>
-      </div>
-    </section>
 
     <section class="anime" id="anime" aria-labelledby="anime-title">
       <div class="anime-inner">
@@ -177,12 +157,16 @@
     </section>
 
     <section class="when" id="when">
-      <p class="section-tag">Next stream</p>
-      <img class="when-dubzilla" src="assets/dubzilla-member.jpg" alt="Dubzilla counting down to the next DUBZ stream" width="120" height="120" loading="lazy">
-      <h2 class="when-mega" id="when-heading">Sunday, 9pm</h2>
-      <p class="when-sub">Next DUBZ stream (UK time)</p>
-      <p class="when-note">Stream times drop here and on TikTok first. If the lights are on, we’re running it.</p>
-      <div class="stream-countdown" id="stream-countdown" aria-live="polite" aria-atomic="true" hidden></div>
+      <p class="section-tag">Catch the stream</p>
+      <img class="when-dubzilla" src="assets/dubzilla-member.jpg" alt="Dubzilla, the Kri5pydubz mascot, ready for the next DUBZ stream" width="120" height="120" loading="lazy">
+      <h2 class="when-mega" id="when-heading">Catch the stream</h2>
+      <p class="when-sub">Live on Twitch and TikTok</p>
+      <p class="when-note">Stream times drop on TikTok and Discord first. If the lights are on, we’re running it.</p>
+      <div class="hero-actions when-actions">
+        <a class="btn btn-primary" href="https://www.twitch.tv/kri5pydubz" target="_blank" rel="noopener">Watch on Twitch</a>
+        <a class="btn btn-ghost" href="https://www.tiktok.com/@kri5pydubz" target="_blank" rel="noopener">Watch on TikTok</a>
+        <a class="btn btn-ghost" href="https://discord.gg/ggPTmTGKsY" target="_blank" rel="noopener">Join the DUBZ Discord</a>
+      </div>
     </section>
 
     <section class="fotn" id="fotn">
@@ -208,7 +192,7 @@
         <li><a href="https://wank.wavu.wiki/player/5F5QjtJLLaGM"><span class="door-name">Ranked</span><span class="door-meta">DUBZ|Kri5pydubz</span></a></li>
         <li><a href="members"><span class="door-name">DUBZ Members</span><span class="door-meta">The crew wall</span></a></li>
         <li><a href="#anime"><span class="door-name">Dubzilla Anime</span><span class="door-meta">Episode 01 · The Forbidden Sample</span></a></li>
-        <li><a href="merch"><span class="door-name">Merch</span><span class="door-meta">Drops when ready</span></a></li>
+        <li><a href="merch"><span class="door-name">Merch</span><span class="door-meta">The shop is open</span></a></li>
         <li><a href="play"><span class="door-name">Play</span><span class="door-meta">Neon Streets · Dubzilla</span></a></li>
       </ul>
     </section>
@@ -222,10 +206,7 @@
   </footer>
 
   <script src="script.js?v=20260908b"></script>
-  <script src="assets/streams.js?v=20261025a" defer></script>
-  <script src="assets/countdown.js?v=20261025a" defer></script>
   <script src="assets/fotn.js?v=20261024b" defer></script>
-  <script src="assets/gta6-countdown.js?v=20261111c" defer></script>
 <script data-goatcounter="https://kri5pydubz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
