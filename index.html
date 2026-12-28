@@ -44,6 +44,82 @@
 }
   </script>
   <link rel="stylesheet" href="assets/anime-theme.css?v=20261222a">
+  <style>
+    /* Homepage featured Dubzilla Anime card (links to the Anime page) */
+    .feature-card {
+      display: grid;
+      gap: 1.5rem;
+      align-items: center;
+      padding: clamp(0.9rem, 2.5vw, 1.5rem);
+      border: 1px solid rgba(54, 230, 255, 0.45);
+      background:
+        radial-gradient(26rem 14rem at 100% 0%, rgba(168, 85, 255, 0.2), transparent 70%),
+        linear-gradient(180deg, var(--panel-2), var(--panel));
+      clip-path: var(--cut);
+    }
+    @media (min-width: 56rem) {
+      .feature-card { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2rem; }
+    }
+    .feature-art {
+      position: relative;
+      display: block;
+      border: 1px solid rgba(54, 230, 255, 0.55);
+      box-shadow: 0 0 34px rgba(54, 230, 255, 0.18), 10px 10px 0 rgba(168, 85, 255, 0.35);
+      clip-path: var(--cut);
+      overflow: hidden;
+    }
+    .feature-art img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 0.25s ease; }
+    .feature-art:hover img, .feature-art:focus-visible img { transform: scale(1.03); }
+    .feature-play {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      width: 4.2rem;
+      height: 3rem;
+      display: grid;
+      place-items: center;
+      padding-left: 0.2rem;
+      font-size: 1.3rem;
+      color: #120c00;
+      background: var(--gold);
+      clip-path: var(--cut-sm);
+      box-shadow: 0 0 24px rgba(255, 201, 60, 0.55);
+    }
+    .feature-copy { display: grid; gap: 1rem; min-width: 0; }
+    .feature-eps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+    .feature-eps a {
+      display: grid;
+      grid-template-columns: 5.5rem minmax(0, 1fr);
+      gap: 0.8rem;
+      align-items: center;
+      padding: 0.45rem;
+      text-decoration: none;
+      color: #fff;
+      font-family: var(--display);
+      font-size: 1.15rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      background: rgba(5, 6, 15, 0.55);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gold);
+      clip-path: var(--cut-sm);
+    }
+    .feature-eps a:hover, .feature-eps a:focus-visible { border-color: var(--cyan); color: var(--cyan); }
+    .feature-eps a.is-next { border-left-color: var(--violet); }
+    .feature-eps img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+    .feature-ep-no { display: block; font-family: var(--hud); font-size: 0.72rem; letter-spacing: 0.18em; color: var(--cyan); }
+    .feature-eps a.is-next .feature-ep-no { color: var(--violet); }
+    .feature-soon {
+      display: grid;
+      place-items: center;
+      aspect-ratio: 16 / 9;
+      font-size: 1.4rem;
+      color: #e6d4ff;
+      border: 1px dashed rgba(168, 85, 255, 0.7);
+      background: radial-gradient(rgba(168, 85, 255, 0.35) 1px, transparent 1.5px) 0 0 / 7px 7px, linear-gradient(135deg, #1a1240, #0a0c1f);
+    }
+    @media (prefers-reduced-motion: reduce) { .feature-art img { transition: none; } }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -56,7 +132,7 @@
       <a href="/#who">Who</a>
       <a href="/#when">When</a>
       <a href="/#watch">Watch</a>
-      <a href="/#anime">Anime</a>
+      <a href="anime">Anime</a>
       <a href="members">Members</a>
       <a href="merch">Merch</a>
       <a href="play">Play</a>
@@ -76,7 +152,7 @@
         <p class="hook">Kri5pydubz. Let’s run it.</p>
         <p class="lede">Alley tags, anime frames, good vibes nights. Not a coaching clinic. Not a ranked sweat factory. Just the crew and the session.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#anime">Watch Episodes 01 &amp; 02</a>
+          <a class="btn btn-primary" href="anime">Watch Episodes 01 &amp; 02</a>
           <a class="btn btn-ghost" href="https://www.tiktok.com/@kri5pydubz">Catch it on TikTok</a>
           <p class="when-chip"><a href="#when">Check here for the next stream</a></p>
         </div>
@@ -84,7 +160,7 @@
       </div>
       <figure class="hero-art hero-panel">
         <span class="hero-ep">EP.01 &amp; EP.02 // NOW SHOWING</span>
-        <a href="#ep02" aria-label="Watch DUBZILLA Episode 02: Dead Air">
+        <a href="anime#ep02" aria-label="Watch DUBZILLA Episode 02: Dead Air">
           <img
             src="assets/videos/dubzilla-anime-ep02-poster.jpg"
             width="1280" height="720"
@@ -101,7 +177,7 @@
       </div>
       <h2 id="hub-title">Pick your panel</h2>
       <ul class="hub-grid">
-        <li><a class="hub-card hub-card--anime" href="#anime"><span class="hub-no">01 // ANIME</span><span class="hub-name">Dubzilla Anime</span><span class="hub-meta">Episodes 01 &amp; 02 · Now Showing</span><span class="hub-go">Watch now →</span></a></li>
+        <li><a class="hub-card hub-card--anime" href="anime"><span class="hub-no">01 // ANIME</span><span class="hub-name">Dubzilla Anime</span><span class="hub-meta">Episodes 01 &amp; 02 · Now Showing</span><span class="hub-go">Open the Anime page →</span></a></li>
         <li><a class="hub-card hub-card--games" href="play"><span class="hub-no">02 // GAMES</span><span class="hub-name">DUBZ Lab</span><span class="hub-meta">Neon Streets · Dubz Highway Racer</span><span class="hub-go">Play →</span></a></li>
         <li><a class="hub-card hub-card--news" href="news"><span class="hub-no">03 // NEWS</span><span class="hub-name">DUBZ News</span><span class="hub-meta">Crew updates and Tekken 8 news</span><span class="hub-go">Read →</span></a></li>
         <li><a class="hub-card hub-card--crew" href="members"><span class="hub-no">04 // CREW</span><span class="hub-name">DUBZ Members</span><span class="hub-meta">The crew wall</span><span class="hub-go">Meet the crew →</span></a></li>
@@ -110,7 +186,7 @@
     </section>
 
 
-    <section class="anime" id="anime" aria-labelledby="anime-title">
+    <section class="anime anime-feature" id="anime" aria-labelledby="anime-title">
       <div class="anime-inner">
         <div class="anime-head">
           <div>
@@ -119,35 +195,21 @@
           </div>
           <span class="ep-badge">Episode 03: OFFBEAT — Coming Next</span>
         </div>
-        <div class="anime-layout">
-          <div class="anime-frame">
-            <video controls playsinline preload="metadata" poster="assets/videos/dubzilla-anime-ep01-poster.jpg" width="1280" height="720" aria-label="DUBZILLA Episode 01: The Forbidden Sample">
-              <source src="assets/videos/dubzilla-anime-ep01-the-forbidden-sample.mp4" type="video/mp4">
-              Your browser can’t play this video. <a href="assets/videos/dubzilla-anime-ep01-the-forbidden-sample.mp4">Download Episode 01</a>.
-            </video>
-          </div>
-          <div class="anime-side">
-            <p class="anime-caption"><strong>DUBZILLA Episode 01: The Forbidden Sample.</strong> Press play and watch it right here.</p>
+        <div class="feature-card">
+          <a class="feature-art" href="anime" aria-label="Open the Dubzilla Anime page">
+            <img src="assets/videos/dubzilla-anime-ep02-poster.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="DUBZILLA Episode 02: Dead Air title card, two figures looking out over a rainy neon city at night">
+            <span class="feature-play" aria-hidden="true">▶</span>
+          </a>
+          <div class="feature-copy">
+            <p class="anime-caption"><strong>The Dubzilla anime now has its own page.</strong> Watch Episode 01: The Forbidden Sample and Episode 02: Dead Air back to back, and see what’s coming next.</p>
+            <ul class="feature-eps">
+              <li><a href="anime#ep01"><img src="assets/videos/dubzilla-anime-ep01-poster.jpg" width="1280" height="720" loading="lazy" alt=""><span><span class="feature-ep-no">Episode 01</span>The Forbidden Sample</span></a></li>
+              <li><a href="anime#ep02"><img src="assets/videos/dubzilla-anime-ep02-poster.jpg" width="1280" height="720" loading="lazy" alt=""><span><span class="feature-ep-no">Episode 02</span>Dead Air</span></a></li>
+              <li><a class="is-next" href="anime#ep03"><span class="feature-soon" aria-hidden="true">03</span><span><span class="feature-ep-no">Episode 03</span>OFFBEAT · Coming Next</span></a></li>
+            </ul>
             <div class="anime-actions">
-              <a class="btn btn-primary" href="https://youtu.be/Derx8u6zK4I" target="_blank" rel="noopener">Watch on YouTube</a>
-              <a class="btn btn-ghost" href="news#dubz">DUBZ news</a>
-            </div>
-          </div>
-        </div>
-        <div class="anime-layout" id="ep02" style="margin-top:2.5rem;scroll-margin-top:5rem;">
-          <div class="anime-frame">
-            <video controls playsinline preload="metadata" poster="assets/videos/dubzilla-anime-ep02-poster.jpg" width="1280" height="720" aria-label="DUBZILLA Episode 02: Dead Air">
-              <source src="assets/videos/dubzilla-anime-ep02-dead-air.mp4" type="video/mp4">
-              Your browser can’t play this video. <a href="assets/videos/dubzilla-anime-ep02-dead-air.mp4">Download Episode 02</a>.
-            </video>
-          </div>
-          <div class="anime-side">
-            <p class="anime-caption"><strong>DUBZILLA Episode 02: Dead Air.</strong> Press play and watch it right here.</p>
-            <div class="ep-next-card">
-              <p class="ep-next-label">Up next // EP.03</p>
-              <h3>OFFBEAT</h3>
-              <p>Episode 03 of the Dubzilla anime is coming next.</p>
-              <span class="ep-wave" aria-hidden="true"></span>
+              <a class="btn btn-primary" href="anime">Go to the Anime page →</a>
+              <a class="btn btn-ghost" href="https://youtu.be/Derx8u6zK4I" target="_blank" rel="noopener">Watch on YouTube</a>
             </div>
           </div>
         </div>
@@ -202,7 +264,7 @@
         <li><a href="https://paypal.me/kri5pydubz"><span class="door-name">PayPal</span><span class="door-meta">paypal.me/kri5pydubz</span></a></li>
         <li><a href="https://wank.wavu.wiki/player/5F5QjtJLLaGM"><span class="door-name">Ranked</span><span class="door-meta">DUBZ|Kri5pydubz</span></a></li>
         <li><a href="members"><span class="door-name">DUBZ Members</span><span class="door-meta">The crew wall</span></a></li>
-        <li><a href="#anime"><span class="door-name">Dubzilla Anime</span><span class="door-meta">Episodes 01 &amp; 02 · Now Showing</span></a></li>
+        <li><a href="anime"><span class="door-name">Dubzilla Anime</span><span class="door-meta">Episodes 01 &amp; 02 · Now Showing</span></a></li>
         <li><a href="merch"><span class="door-name">Merch</span><span class="door-meta">The shop is open</span></a></li>
         <li><a href="play"><span class="door-name">Play</span><span class="door-meta">Neon Streets · Dubzilla</span></a></li>
       </ul>
