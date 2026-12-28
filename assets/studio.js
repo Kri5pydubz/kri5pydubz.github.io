@@ -57,6 +57,27 @@
     card.addEventListener('mouseleave', stop);
     card.addEventListener('focusin', start);
     card.addEventListener('focusout', stop);
+    // Click or Enter/Space toggles the trailer in place: start it, then toggle sound, then stop.
+    const setSound = (on) => {
+      v.muted = !on;
+      if (sound) {
+        sound.textContent = on ? '\uD83D\uDD0A' : '\uD83D\uDD07';
+        sound.setAttribute('aria-label', on ? 'Mute trailer' : 'Turn trailer sound on');
+      }
+    };
+    const toggle = () => {
+      if (v.paused || !thumb.classList.contains('is-previewing')) { setSound(false); v.currentTime = 0; start(); }
+      else if (v.muted) { setSound(true); v.play().catch(() => {}); }
+      else { setSound(false); thumb.classList.remove('is-previewing'); v.pause(); v.currentTime = 0; }
+    };
+    card.addEventListener('click', (ev) => {
+      if (ev.target.closest('[data-sound]')) return;
+      toggle();
+    });
+    card.addEventListener('keydown', (ev) => {
+      if (ev.target !== card) return;
+      if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); toggle(); }
+    });
     if (sound) sound.addEventListener('click', (ev) => {
       ev.preventDefault(); ev.stopPropagation();
       v.muted = !v.muted;
