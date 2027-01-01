@@ -45,53 +45,6 @@
     syncPlay();
   });
 
-  // Ep 03 card: muted trailer preview on hover, keyboard focus, or when scrolled into view on touch screens.
-  const card = document.querySelector('.ep03-card');
-  if (card) {
-    const thumb = card.querySelector('.yt-thumb');
-    const v = card.querySelector('video.preview');
-    const sound = card.querySelector('.yt-sound');
-    const start = () => { thumb.classList.add('is-previewing'); v.play().catch(() => {}); };
-    const stop = () => { if (!v.muted) return; thumb.classList.remove('is-previewing'); v.pause(); };
-    card.addEventListener('mouseenter', start);
-    card.addEventListener('mouseleave', stop);
-    card.addEventListener('focusin', start);
-    card.addEventListener('focusout', stop);
-    // Click or Enter/Space toggles the trailer in place: start it, then toggle sound, then stop.
-    const setSound = (on) => {
-      v.muted = !on;
-      if (sound) {
-        sound.textContent = on ? '\uD83D\uDD0A' : '\uD83D\uDD07';
-        sound.setAttribute('aria-label', on ? 'Mute trailer' : 'Turn trailer sound on');
-      }
-    };
-    const toggle = () => {
-      if (v.paused || !thumb.classList.contains('is-previewing')) { setSound(false); v.currentTime = 0; start(); }
-      else if (v.muted) { setSound(true); v.play().catch(() => {}); }
-      else { setSound(false); thumb.classList.remove('is-previewing'); v.pause(); v.currentTime = 0; }
-    };
-    card.addEventListener('click', (ev) => {
-      if (ev.target.closest('[data-sound]')) return;
-      toggle();
-    });
-    card.addEventListener('keydown', (ev) => {
-      if (ev.target !== card) return;
-      if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); toggle(); }
-    });
-    if (sound) sound.addEventListener('click', (ev) => {
-      ev.preventDefault(); ev.stopPropagation();
-      v.muted = !v.muted;
-      sound.textContent = v.muted ? '\uD83D\uDD07' : '\uD83D\uDD0A';
-      sound.setAttribute('aria-label', v.muted ? 'Turn trailer sound on' : 'Mute trailer');
-      if (!v.muted) { v.currentTime = 0; start(); }
-    });
-    if (window.matchMedia('(hover: none)').matches && 'IntersectionObserver' in window && !reduce) {
-      new IntersectionObserver((entries) => {
-        entries.forEach((e) => { if (e.isIntersecting) start(); else stop(); });
-      }, { threshold: 0.6 }).observe(card);
-    }
-  }
-
   // Playtest form: AJAX to FormSubmit, inline feedback, normal POST fallback.
   const form = document.getElementById('playtest-form');
   if (form) {
